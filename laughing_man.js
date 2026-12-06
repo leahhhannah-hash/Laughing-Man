@@ -41,12 +41,15 @@ element.addEventListener("mouseover", ()=> {
 element.addEventListener("mouseout", ()=> {
     element.src = originalImage;
 });
-        setInterval(())=>{
+//    //change boarder to red when img hits the wall   
+       setInterval(())=>{
             if(x<=- || x>= 450) {
                 dx*=1; 
+            box.style.backgroundColor = "red";
             }
             if (y<=0 || y>=350){
                 dy*=1;
+            box.style.backgroundColor = "green";
             }
             x = x+dx;
             y = y+dy;
