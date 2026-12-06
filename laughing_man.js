@@ -17,6 +17,7 @@ firstSquare.addEventListener("mouseout", ()=> {
 });
 //All other squares 
 let box.document.querySelector("#box");
+//loop for squares 
 for (let i = 0; i<SQUARE_COUNT;i++){
     let square = document.createElement("img");
     square.src="laughing_man.jpg"
@@ -32,6 +33,11 @@ Array.from(box.children).forEach(
         let dy = SPEED * (Math.random()*2-1)
         let x = parseInt(element.style.left);
         let y = parseInt(element.style.top); 
+//mouse over img = Orochimaru.jpg
+let originalImage = element.src;
+element.addEventListener("mouseover", ()=> {
+    element.src = "Orochimaru.jpg";
+});
         setInterval(())=>{
             if(x<=- || x>= 450) {
                 dx*=1; 
