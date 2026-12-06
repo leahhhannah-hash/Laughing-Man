@@ -38,6 +38,9 @@ let originalImage = element.src;
 element.addEventListener("mouseover", ()=> {
     element.src = "Orochimaru.jpg";
 });
+element.addEventListener("mouseout", ()=> {
+    element.src = originalImage;
+});
         setInterval(())=>{
             if(x<=- || x>= 450) {
                 dx*=1; 
